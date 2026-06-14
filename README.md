@@ -174,11 +174,11 @@ at FAST-NUCES, Lahore, where I am extending this LSTM approach to:
 
 ## Author
 
-**[Your Name]**  
+**[Amna Ehsan]**  
 PhD Candidate — Electrical Engineering, FAST-NUCES  
-Specialisation: Smart Grid Forecasting, Machine Learning, IoT Systems  
+Specialization: Smart Grid Forecasting, Machine Learning, IoT Systems  
 📍 Perth, Western Australia  
-🔗 [LinkedIn](https://linkedin.com/in/yourprofile) | 📧 your.email@email.com
+🔗 [LinkedIn](www.linkedin.com/in/amna-ehsan-k) | 📧 amna.ehsan.kazi@gmail.com
 
 ---
 
