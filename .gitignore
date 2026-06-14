@@ -1,0 +1,35 @@
+# Data files (too large for GitHub)
+data/raw/
+data/processed/
+*.csv
+*.xlsx
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+venv/
+.venv/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# Model weights (large files)
+*.pt
+*.pth
+*.h5
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Keep these tracked
+!data/README.md
+!data/processed/.gitkeep
+!results/.gitkeep
